@@ -72,6 +72,7 @@ Safe change guidance for legacy and existing codebases.
 - Characterization tests and seam discovery
 - Incremental refactoring without breaking behavior
 - Splitting large classes and methods
+- Reviewing modules, layers, boundaries, and dependency direction when the architecture itself drives coupling
 - Sprout, Wrap, and Extract-and-Override techniques
 - Decision rules: refactor now vs wait
 - Consumer compatibility, caller migration, and restartable data migrations

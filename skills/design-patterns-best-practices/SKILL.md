@@ -129,7 +129,7 @@ Use `ddd-best-practices` when the main decision is Aggregate repository semantic
 ## Related Skills
 
 - Use `oop-best-practices` for everyday code quality choices.
-- Use `refactoring-best-practices` when applying a pattern inside risky existing code.
+- Use `refactoring-best-practices` when applying a pattern inside risky existing code, or when changing Clean Architecture layers and dependency direction through protected incremental moves.
 - Use `rest-api-best-practices` when applying patterns at the HTTP API boundary (Adapter, DTO, Result, Repository).
 - Use `ddd-best-practices` for Aggregate-oriented repository contracts and persistence boundaries.
 

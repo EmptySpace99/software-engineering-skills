@@ -1,10 +1,10 @@
 ---
 name: refactoring-best-practices
-description: Use when changing existing structure without changing behavior, adding characterization tests, isolating hard dependencies, consolidating APIs, migrating callers, introducing value objects or domain events, replacing null/string/generic exceptions with typed failure contracts, removing legacy paths safely, or making small local improvements to readability, naming, comments, and expression clarity without structural redesign. Applies to protected incremental change, not an unverified rewrite or unrelated cleanup.
+description: Use when changing existing structure without changing behavior, adding characterization tests, isolating hard dependencies, consolidating APIs, migrating callers, introducing value objects or domain events, replacing null/string/generic exceptions with typed failure contracts, removing legacy paths safely, reviewing module/layer/boundary structure and dependency direction, or making small local improvements to readability, naming, comments, and expression clarity without structural redesign. Applies to protected incremental change, not an unverified rewrite or unrelated cleanup.
 license: MIT
 metadata:
   author: luckys
-  version: "1.1.0"
+  version: "1.3.0"
 ---
 
 # Refactoring Best Practices
@@ -18,12 +18,14 @@ Use this skill when the main challenge is changing existing code safely.
 3. Add feedback before adding abstraction.
 4. Change one responsibility at a time.
 5. Let the current pain point decide the next move.
+6. Treat modules, layers, folders, boundaries, and dependency direction as part of structure. A good refactoring review asks whether the architecture is carrying the code well before deciding that only one file is misplaced.
 
 ## Safe Refactoring Workflow
 
 1. Observe current behavior.
    - Identify outputs, side effects, and error paths.
    - Identify what must not change.
+   - Review whether the current modules, layers, boundaries, and dependency directions match the responsibilities and change patterns you are touching.
 
 2. Add feedback.
    - Prefer characterization tests around visible behavior.
@@ -39,6 +41,8 @@ Use this skill when the main challenge is changing existing code safely.
    - introduce value object
    - introduce first-class collection
    - move method
+   - reshape a module, layer, or boundary when the existing structure is the source of coupling
+   - move module or file to the package or layer that owns its responsibility
    - replace conditional with polymorphism
    - separate construction from behavior
    - extract a Domain Event and one secondary subscriber
@@ -53,6 +57,8 @@ Use this skill when the main challenge is changing existing code safely.
 - Replace type codes and unstable conditionals with explicit roles.
 - Wrap infrastructure behind ports or adapters.
 - Split classes when different method clusters change for different reasons.
+- Reshape modules, layers, or boundaries when the current structure causes the wrong dependencies, hides ownership, or makes one business change spread across unrelated areas.
+- Relocate a file or module only after checking whether the target boundary itself is sound — one boundary at a time, with imports and callers updated under feedback.
 
 ## Red Flags
 
@@ -61,6 +67,8 @@ Use this skill when the main challenge is changing existing code safely.
 - Splitting code into tiny classes without a clearer model.
 - Introducing inheritance only to make tests easier.
 - Refactoring based on aesthetics alone while ignoring risk.
+- Assuming existing modules, layers, or Bounded Contexts are correct just because folders already exist.
+- Mass folder reshuffles that invent a target architecture without a protected seam and a clear ownership reason for each move.
 
 ## Decision Rules
 
@@ -70,6 +78,8 @@ Use this skill when the main challenge is changing existing code safely.
 - the code is blocking a real change
 - the next feature would deepen coupling or duplication
 - the current structure makes defects likely
+- the current modules, layers, or boundaries force the wrong dependency direction or hide ownership
+- a file's package or folder placement is one symptom of a deeper boundary problem
 
 ### Wait when
 
@@ -77,12 +87,13 @@ Use this skill when the main challenge is changing existing code safely.
 - the pain is hypothetical
 - the abstraction is not yet stable enough to deserve a new type
 - the change is broad but the understanding is still weak
+- the desired architecture or folder layout is stylistic and does not fix a real boundary, dependency, or change-cost problem
 
 ## References
 
 - Read `references/compatibility-and-migration.md` when changing callers, deleting legacy paths, or migrating persisted representations.
 - Read `references/safe-change-workflow.md` for seam-based refactoring guidance, sensing and separation, and the legacy code change algorithm.
-- Read `references/refactoring-moves.md` for tactical moves, including the incremental Value Object migration sequence, and when to use them.
+- Read `references/refactoring-moves.md` for tactical moves, including Reshape Module / Boundary, Move Module / File, the incremental Value Object migration sequence, and when to use them.
 - Read `references/code-smells.md` when recognizing a problem, using temporal co-change as design evidence, and choosing the right move.
 - Read `references/legacy-code-techniques.md` for Sprout, Wrap, Extract and Override, and other techniques for working without tests.
 - Read `references/characterization-tests.md` for how to write tests before refactoring untested code.
@@ -95,8 +106,8 @@ Use this skill when the main challenge is changing existing code safely.
 ## Related Skills
 
 - Use `oop-best-practices` for everyday new code decisions.
-- Use `design-patterns-best-practices` when the main issue is choosing an object collaboration pattern.
-- Use `ddd-best-practices` when moving invariants, splitting a God Aggregate, introducing a root, changing a consistency boundary, or shaping a domain Repository extracted from legacy persistence.
+- Use `design-patterns-best-practices` when the main issue is choosing an object collaboration pattern, or when deciding which Clean Architecture layer a relocated type belongs in.
+- Use `ddd-best-practices` when moving invariants, splitting a God Aggregate, introducing a root, changing a consistency boundary, shaping a domain Repository extracted from legacy persistence, or evaluating whether Bounded Context and hexagonal layer boundaries (`domain` / `application` / `infrastructure`) are appropriate before moving code.
 - Use `data-migration-best-practices` for moving or backfilling persisted data; this skill owns only the safe code seams and compatibility paths around that operational migration.
 
 ## Source Influences

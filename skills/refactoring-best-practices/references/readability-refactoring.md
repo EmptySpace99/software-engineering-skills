@@ -75,6 +75,7 @@ The goal is not to maximize the number of intermediate variables or lines. It is
 - Avoid extracting trivial expressions into separate functions without a meaningful readability benefit.
 - Avoid excessive fragmentation that forces readers to jump between multiple functions to understand simple logic.
 - Do not introduce additional architectural layers or abstractions unless they solve an actual problem.
+- Do not reorganize packages or folders under a readability-only pass; when architecture, boundaries, or placement are the coupling problem, use Reshape Module / Boundary or Move Module / File in `refactoring-moves.md` with the structural workflow in `SKILL.md`.
 - Remember that keeping related logic together can sometimes be clearer than extracting it.
 
 **Important:** A function does not automatically become better by extracting more helper functions. Choose the structure that makes the overall implementation easiest to understand.

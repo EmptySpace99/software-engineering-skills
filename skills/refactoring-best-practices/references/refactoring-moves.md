@@ -14,6 +14,50 @@ Use when:
 - callers need to pull data out before a decision can happen
 - feature envy is visible
 
+## Reshape Module / Boundary
+
+Use when:
+- the current modules, layers, packages, or Bounded Contexts do not match observed responsibilities or change patterns
+- dependency direction is inverted across a boundary, so business rules depend on delivery, persistence, framework, or vendor details
+- a single business change routinely crosses unrelated folders because the boundary cuts through one concept
+- a catch-all module, shared layer, or technical layer has become the real owner of domain decisions
+- moving one file would only hide the problem because the target module or layer is also poorly designed
+
+Do not use when:
+- the current structure is merely unfamiliar but keeps change local and dependencies inward
+- there is no evidence from behavior, imports, co-change, domain language, or release pressure
+- the intended architecture is a full rewrite plan instead of an incremental migration path
+
+Safe sequence:
+1. State the architectural problem as a change-cost or dependency problem, not as a folder preference.
+2. Map the current dependencies and ownership boundaries around the change you are making.
+3. Check whether the existing boundary is valid; if not, use `ddd-best-practices` for domain and Bounded Context boundaries or `design-patterns-best-practices` for Clean Architecture layer choices.
+4. Choose the smallest boundary change that improves dependency direction or ownership.
+5. Protect behavior, then migrate one vertical slice, caller group, or adapter seam at a time.
+6. Keep compatibility paths until all callers, imports, DI wiring, and public entry points have moved.
+
+## Move Module / File
+
+Use when:
+- a type's package, folder, or module no longer matches its responsibility or dependency direction
+- domain or application code lives beside controllers, ORM entities, or framework wiring and that placement creates coupling
+- a Bounded Context, layer, or port boundary is sound and the file sits on the wrong side of it
+- co-change or import direction shows the current home forces the wrong collaborators to know each other
+
+Do not use when:
+- the only motive is a prettier tree or a wholesale Clean Architecture rename with no ownership reason
+- the target layout is still speculative and no seam or feedback protects the move
+- the problem is the design of the module, layer, or boundary itself; use Reshape Module / Boundary first
+- readability-only work that should stay inside the current file (see `readability-refactoring.md`)
+
+Safe sequence:
+1. Name the ownership or dependency problem the current location causes.
+2. Verify the destination boundary is appropriate; if it is not, reshape the boundary before relocating files into it.
+3. Choose the target package or layer with `ddd-best-practices` (Bounded Context / hexagonal folders) or `design-patterns-best-practices` (Clean Architecture layers) — this skill owns the safe move, not the target taxonomy.
+4. Protect behavior (characterization or existing tests) before relocating.
+5. Move one cohesive unit; update imports, exports, DI wiring, and public paths.
+6. Re-run feedback; delete the empty former path only when nothing still depends on it.
+
 ## Extract Class
 
 Use when:

@@ -115,7 +115,7 @@ Return complete Aggregates for invariant-bearing work; use dedicated query model
 
 - Use `oop-best-practices` for detailed Value Object construction, equality, immutability, optionality, persistence, and everyday object design within a Bounded Context.
 - Use `design-patterns-best-practices` for GoF and enterprise patterns inside the domain.
-- Use `refactoring-best-practices` when evolving an existing domain model safely.
+- Use `refactoring-best-practices` when evolving an existing domain model safely, including reshaping Bounded Context or hexagonal boundaries one seam at a time.
 - Use `tdd-best-practices` for invariant-first Aggregate tests, deterministic fixtures, and concurrency integration tests.
 - Use `infrastructure-design` for transaction boundaries, optimistic locking, and reliable Outbox implementation.
 - Use `rest-api-best-practices` when exposing the domain through an HTTP API and translating domain errors to status codes.

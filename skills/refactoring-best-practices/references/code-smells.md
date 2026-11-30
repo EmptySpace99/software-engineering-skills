@@ -195,6 +195,25 @@ Move to apply: Move Method to transfer behavior into the class; Introduce Value 
 
 ---
 
+## Poor Module or Layer Boundary
+
+Recognition signals:
+- Domain or application logic lives under controllers, frameworks, or infrastructure folders
+- A package import points outward: inner concepts depend on outer adapters
+- Finding the owner of a rule requires opening several unrelated directories
+- New features keep landing in a catch-all folder because no clearer home exists
+- One business capability is split across technical folders that must always change together
+- A "shared" or "common" module owns business decisions because no domain module owns them
+
+What it means:
+- The architectural structure itself may not match responsibility, ownership, or dependency direction
+- Method-level cleanup or moving one file will not fix coupling caused by the wrong boundary
+- The right target may be a redesigned module, layer, Bounded Context, or port boundary, not the current folder tree
+
+Move to apply: Reshape Module / Boundary when the structure is wrong; Move Module / File only when the boundary is sound and the file is misplaced. Use `ddd-best-practices` or Clean Architecture guidance in `design-patterns-best-practices` to choose boundaries and layers. Do not mass-relocate the tree without a protected seam.
+
+---
+
 ## Temporal Coupling in Version History
 
 Recognition signals:
@@ -212,6 +231,6 @@ How to investigate:
 - Exclude generated files, formatting commits, bulk migrations, and mechanical renames
 - Confirm the signal against domain language, invariants, ownership, and runtime consistency
 
-Move to apply: Move validation into the Value Object that owns intrinsic validity; Move Method behind the Aggregate Root for stateful rules; Extract Class or first-class collection when one concept is scattered. Treat temporal coupling as evidence, never as proof.
+Move to apply: Move validation into the Value Object that owns intrinsic validity; Move Method behind the Aggregate Root for stateful rules; Extract Class or first-class collection when one concept is scattered; Reshape Module / Boundary when co-change shows the architecture cuts through a cohesive concept; Move Module / File when the boundary is sound but the file is misplaced. Treat temporal coupling as evidence, never as proof.
 
 Source: [CodelyTV/aggregates-course](https://github.com/CodelyTV/aggregates-course), temporal-coupling lesson and history examples.
