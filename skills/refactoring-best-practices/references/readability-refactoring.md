@@ -1,9 +1,6 @@
----
-name: readability-refactoring
-description: Improves the readability and maintainability of existing code through small, focused refactoring. Use when simplifying functions, improving variable names, clarifying conditions, reducing repetition, improving comments, or making code easier to understand without changing its behavior.
----
-
 # Readability Refactoring
+
+Use this reference for small, local improvements to existing code: clearer naming, simpler conditions, more understandable comments, reduced repetition, and expression clarity — without structural redesign or behavior change.
 
 Improve existing code so another developer can understand it more easily, without unnecessarily changing its structure or behavior.
 
