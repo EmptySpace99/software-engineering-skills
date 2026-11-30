@@ -1,6 +1,6 @@
 ---
 name: refactoring-best-practices
-description: Use when changing existing structure without changing behavior, adding characterization tests, isolating hard dependencies, consolidating APIs, migrating callers, introducing value objects or domain events, replacing null/string/generic exceptions with typed failure contracts, or removing legacy paths safely. Applies to protected incremental change, not an unverified rewrite or unrelated cleanup.
+description: Use when changing existing structure without changing behavior, adding characterization tests, isolating hard dependencies, consolidating APIs, migrating callers, introducing value objects or domain events, replacing null/string/generic exceptions with typed failure contracts, or removing legacy paths safely. Applies to protected incremental change, not an unverified rewrite or unrelated cleanup. For small, local improvements to readability, naming, comments, and expression clarity without structural redesign, use readability-refactoring instead.
 license: MIT
 metadata:
   author: luckys
@@ -81,7 +81,6 @@ Use this skill when the main challenge is changing existing code safely.
 ## References
 
 - Read `references/compatibility-and-migration.md` when changing callers, deleting legacy paths, or migrating persisted representations.
-
 - Read `references/safe-change-workflow.md` for seam-based refactoring guidance, sensing and separation, and the legacy code change algorithm.
 - Read `references/refactoring-moves.md` for tactical moves, including the incremental Value Object migration sequence, and when to use them.
 - Read `references/code-smells.md` when recognizing a problem, using temporal co-change as design evidence, and choosing the right move.
@@ -94,6 +93,7 @@ Use this skill when the main challenge is changing existing code safely.
 
 ## Related Skills
 
+- Use `readability-refactoring` for small, local improvements to existing code: clearer naming, simpler conditions, more understandable comments, reduced repetition, and avoiding unnecessary calculations or complexity. Prefer minimal changes that preserve the existing structure and behavior.
 - Use `oop-best-practices` for everyday new code decisions.
 - Use `design-patterns-best-practices` when the main issue is choosing an object collaboration pattern.
 - Use `ddd-best-practices` when moving invariants, splitting a God Aggregate, introducing a root, changing a consistency boundary, or shaping a domain Repository extracted from legacy persistence.
