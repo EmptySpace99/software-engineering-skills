@@ -49,6 +49,37 @@ Improve existing code so another developer can understand it more easily, withou
 - Do not sacrifice readability for insignificant performance improvements.
 - Preserve the original behavior, including filtering and ordering semantics.
 
+### 6. Optimize for Cognitive Readability
+
+- Optimize for how easily another developer can understand the code, not for the minimum number of lines.
+- Prefer explicit, named intermediate values when they clarify intent, represent meaningful steps, or make debugging easier.
+- Keep distinct operations separate when each has a different purpose, such as calculating, converting, adjusting, or normalizing a value.
+- Avoid compressing several meaningful operations into a single expression when doing so makes the logic harder to follow.
+- Avoid deeply nested expressions, excessive chaining, and unnecessary inline calculations.
+- Do not introduce intermediate variables that add no meaningful context or simply repeat an obvious operation.
+- Keep simple expressions inline when they are already easy to understand.
+- Do not sacrifice readability for clever syntax or unnecessary conciseness.
+
+**Example — prefer when each step has a distinct purpose:**
+
+```typescript
+const angleRadians = Math.atan2(dy, dx);
+const angleDegrees = (angleRadians * 180) / Math.PI;
+const headingDegrees = angleDegrees + 90;
+
+return (headingDegrees + 360) % 360;
+```
+
+**Avoid compressing meaningful steps:**
+
+```typescript
+return (((Math.atan2(dy, dx) * 180) / Math.PI) + 90 + 360) % 360;
+```
+
+The goal is not to maximize the number of intermediate variables or lines. It is to make the code's intention obvious without forcing the reader to mentally unpack complex expressions.
+
+**Guiding principle:** Optimize for cognitive simplicity, not code brevity.
+
 ## Refactoring approach
 
 1. Understand what the original code does before changing it.
