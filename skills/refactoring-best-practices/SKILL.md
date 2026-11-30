@@ -108,7 +108,7 @@ Use this skill when the main challenge is changing existing code safely.
 - Use `oop-best-practices` for everyday new code decisions.
 - Use `design-patterns-best-practices` when the main issue is choosing an object collaboration pattern, or when deciding which Clean Architecture layer a relocated type belongs in.
 - Use `ddd-best-practices` when moving invariants, splitting a God Aggregate, introducing a root, changing a consistency boundary, shaping a domain Repository extracted from legacy persistence, or evaluating whether Bounded Context and hexagonal layer boundaries (`domain` / `application` / `infrastructure`) are appropriate before moving code.
-- Use `data-migration-best-practices` for moving or backfilling persisted data; this skill owns only the safe code seams and compatibility paths around that operational migration.
+- Use `infrastructure-design` for durable delivery, Outbox/Inbox, and transaction mechanics around operational data movement; keep caller compatibility and code seams in `references/compatibility-and-migration.md`.
 
 ## Source Influences
 

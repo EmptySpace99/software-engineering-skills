@@ -109,7 +109,7 @@ Treat difficulty writing a test first as a design or boundary signal; legacy con
 - Use `oop-best-practices` when a class is hard to test — the design needs improvement first.
 - Use `refactoring-best-practices` when adding tests to untested legacy code (characterization tests).
 - Use `ddd-best-practices` to decide Aggregate boundaries and invariant ownership before testing them.
-- Use `data-migration-best-practices` to design the operational migration workflow and cutover gates before testing it.
+- Read `references/migration-testing.md` for cutover gates, reconciliation, and idempotency tests around operational data movement.
 
 ## Source Influences
 
