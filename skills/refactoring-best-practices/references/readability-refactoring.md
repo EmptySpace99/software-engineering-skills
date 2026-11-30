@@ -38,6 +38,7 @@ The goal is not to produce shorter code, introduce more abstractions, or demonst
 - Keep filtering, validation, transformation, and output construction understandable.
 - Avoid clever expressions that require the reader to mentally reconstruct the logic.
 - Keep related operations together when their relationship is important.
+- Avoid unnecessary nesting, but do not flatten conditions when doing so makes the logic harder to understand or introduces additional complexity.
 
 ### 3. Cognitive Readability
 
@@ -48,25 +49,12 @@ Optimize for how easily another developer can understand the implementation with
 - Make important assumptions and invariants explicit.
 - Avoid combining multiple meaningful operations into a single expression when doing so obscures intent.
 - Avoid excessive chaining, deeply nested expressions, and unnecessary inline calculations.
-- Do not introduce intermediate variables that add no meaningful context.
+- Do not introduce intermediate variables that add no meaningful context or simply repeat an obvious operation.
 - Keep simple expressions inline when they are already easy to understand.
+- Use named conditions when they give complex logic meaningful context or make its intention clearer.
+- Avoid extracting simple conditions into variables when the names add no meaningful information.
+- Choose between inline expressions and intermediate variables based on the complexity and context of the logic.
 - Do not sacrifice readability for clever syntax or unnecessary conciseness.
-
-**Example — prefer when each step has a distinct purpose:**
-
-```typescript
-const angleRadians = Math.atan2(dy, dx);
-const angleDegrees = (angleRadians * 180) / Math.PI;
-const headingDegrees = angleDegrees + 90;
-
-return (headingDegrees + 360) % 360;
-```
-
-**Avoid compressing meaningful steps:**
-
-```typescript
-return (((Math.atan2(dy, dx) * 180) / Math.PI) + 90 + 360) % 360;
-```
 
 The goal is not to maximize the number of intermediate variables or lines. It is to make the intention obvious.
 
