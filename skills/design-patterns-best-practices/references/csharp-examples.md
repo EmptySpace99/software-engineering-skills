@@ -1341,17 +1341,17 @@ public sealed class Product : Entity
 **Intent:** Wrap a third-party or legacy interface behind the interface your code expects.
 
 ```csharp
-// External SDK — cannot modify
+// External SDK — cannot modify (shape only; wire to the real Stripe client in production)
 public sealed class StripeClient
 {
-    public bool Charge(string token, long amountInCents) =>
-        Console.WriteLine($"Stripe: charging {amountInCents}¢ on {token}") is null ? true : true;
+    public void Charge(string token, long amountInCents) =>
+        Console.WriteLine($"Stripe: charging {amountInCents}¢ on {token}");
 }
 
 // Interface your application depends on
 public interface IPaymentGateway
 {
-    bool Pay(string token, decimal amount);
+    void Pay(string token, decimal amount);
 }
 
 // Adapter bridges the two worlds
@@ -1361,10 +1361,10 @@ public sealed class StripePaymentAdapter : IPaymentGateway
 
     public StripePaymentAdapter(StripeClient client) => this.client = client;
 
-    public bool Pay(string token, decimal amount)
+    public void Pay(string token, decimal amount)
     {
         var cents = (long)Math.Round(amount * 100);
-        return client.Charge(token, cents);
+        client.Charge(token, cents);
     }
 }
 
