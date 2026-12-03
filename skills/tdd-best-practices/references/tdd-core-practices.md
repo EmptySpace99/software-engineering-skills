@@ -169,4 +169,4 @@ Coverage is a negative indicator, not a positive one:
 - Tim Ottinger & Jeff Langr, "Unit Tests Are FIRST" (Pragmatic Bookshelf)
 - Martin Fowler, "Test Pyramid" (martinfowler.com)
 - Robert C. Martin (Uncle Bob), "The Three Laws of TDD"
-- [CodelyTV Four Rules of Simple Design course](https://github.com/CodelyTV/four_rules_of_simple_design-course) (private-method coupling and false-confidence repository mock examples)
+- CodelyTV Four Rules of Simple Design course (private-method coupling and false-confidence repository mock examples)

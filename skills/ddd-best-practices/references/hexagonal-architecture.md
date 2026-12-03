@@ -260,7 +260,7 @@ tests/
 
 ## Hexagonal Architecture in the Frontend
 
-Source: https://github.com/CodelyTV/frontend-hexagonal_architecture-course
+Source: CodelyTV/frontend-hexagonal_architecture-course
 
 The same Ports & Adapters principles that govern a backend service apply identically to a frontend application. The UI framework (React, Vue, Angular) is a driving adapter. The HTTP API, localStorage, and browser APIs are driven adapters. The application use cases and domain model live inside the hexagon, with zero framework imports.
 

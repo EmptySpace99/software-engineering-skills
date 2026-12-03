@@ -1,12 +1,10 @@
 # Agent Skills
 
-[![skills.sh](https://skills.sh/b/luckys/agent-skills)](https://skills.sh/luckys/agent-skills)
-
 A curated collection of reusable agent skills for software design, refactoring, and implementation work. Skills activate automatically when a task matches their description — no explicit invocation needed.
 
 ## Installation
 
-Install all skills into your project using the [skills CLI](https://www.skills.sh):
+Install all skills into your project using the skills CLI:
 
 ```bash
 npx skills add luckys/agent-skills
@@ -27,7 +25,7 @@ npx skills add luckys/agent-skills --skill rest-api-best-practices
 
 Run the command from your project root. Claude Code and other supported agents pick up `SKILL.md` files automatically on the next session.
 
-> Supported agents: Claude Code, Cursor, Codex, GitHub Copilot, Windsurf, Gemini, Cline, and [more](https://www.skills.sh).
+> Supported agents: Claude Code, Cursor, Codex, GitHub Copilot, Windsurf, Gemini, Cline, and more.
 
 ## Available Skills
 
@@ -205,6 +203,6 @@ Skills are synthesized from:
 - Fran Iglesias — API REST series (franiglesias.github.io)
 - Derek Comartin — "CRUD APIs are Poor Design" (codeopinion.com)
 
-Selected operational guidance was also adapted from [Matt Pocock's skills](https://github.com/mattpocock/skills), [Addy Osmani's agent-skills](https://github.com/addyosmani/agent-skills), and [Cursor's pstack skills](https://github.com/cursor/plugins/tree/main/pstack/skills). Each affected skill includes its source links and MIT notices in `references/third-party-notices.md`.
+Selected operational guidance was also adapted from Matt Pocock's skills, Addy Osmani's agent-skills, and Cursor's pstack skills. Each affected skill includes its source links and MIT notices in `references/third-party-notices.md`.
 
 The [comparative review](docs/upstream-skill-review.md) explains the overlap, retained and rejected approaches, and validation limits. The [source manifest](docs/upstream-review-sources.json) pins the reviewed revisions and file hashes.

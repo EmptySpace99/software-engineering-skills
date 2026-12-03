@@ -1,6 +1,6 @@
 # Testing Transaction Boundaries
 
-Source: lessons and counterexamples from [CodelyTV/infrastructure_design-transactions-course](https://github.com/CodelyTV/infrastructure_design-transactions-course), corrected for concurrency and failure semantics.
+Source: lessons and counterexamples from CodelyTV/infrastructure_design-transactions-course, corrected for concurrency and failure semantics.
 
 ## Unit Tests
 

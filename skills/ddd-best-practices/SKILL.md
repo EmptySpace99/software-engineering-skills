@@ -131,7 +131,7 @@ This skill is synthesized from:
 - *Patterns, Principles, and Practices of Domain-Driven Design* by Scott Millett & Nick Tune
 - *Hexagonal Architecture Explained* by Alistair Cockburn & Juan Manuel Garrido de Paz
 - *DDD in PHP* (community resource)
-- [CodelyTV Aggregates course](https://github.com/CodelyTV/aggregates-course)
-- [CodelyTV Repository Pattern course](https://github.com/CodelyTV/repository_pattern-course) (including production counterexamples)
-- [CodelyTV Domain Events course](https://github.com/CodelyTV/domain_modeling-domain_events-course) (including modeling and delivery counterexamples)
-- [CodelyTV Domain Modeling Errors course](https://github.com/CodelyTV/domain_modeling-errors-course) (including Optional, Result, Effect, exhaustivity, and boundary counterexamples)
+- CodelyTV Aggregates course
+- CodelyTV Repository Pattern course (including production counterexamples)
+- CodelyTV Domain Events course (including modeling and delivery counterexamples)
+- CodelyTV Domain Modeling Errors course (including Optional, Result, Effect, exhaustivity, and boundary counterexamples)

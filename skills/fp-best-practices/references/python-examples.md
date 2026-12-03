@@ -2,7 +2,7 @@
 
 Concepts covered: pure functions, composition/pipe, currying, Optional/None, Result pattern, immutable data, higher-order functions, comprehensions, generators, pattern matching.
 
-Libraries: `functools`, `itertools`, [`returns`](https://returns.readthedocs.io), [`toolz`](https://toolz.readthedocs.io).
+Libraries: `functools`, `itertools`, `returns`, `toolz`.
 
 ---
 

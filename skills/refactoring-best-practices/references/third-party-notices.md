@@ -6,7 +6,7 @@ The selectively adapted guidance in this skill was reviewed on 2026-10-11. These
 
 Upstream revision: `49dd158d1076134a641b33efb035946536778336`.
 
-- [skills/engineering/codebase-design/DEEPENING.md](https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/engineering/codebase-design/DEEPENING.md)
+- skills/engineering/codebase-design/DEEPENING.md
 
 License notice:
 
@@ -38,8 +38,8 @@ SOFTWARE.
 
 Upstream revision: `1be8e34187e34647bb83adc3a1323b26ae6f6abe`.
 
-- [skills/code-simplification/SKILL.md](https://github.com/addyosmani/agent-skills/blob/1be8e34187e34647bb83adc3a1323b26ae6f6abe/skills/code-simplification/SKILL.md)
-- [skills/deprecation-and-migration/SKILL.md](https://github.com/addyosmani/agent-skills/blob/1be8e34187e34647bb83adc3a1323b26ae6f6abe/skills/deprecation-and-migration/SKILL.md)
+- skills/code-simplification/SKILL.md
+- skills/deprecation-and-migration/SKILL.md
 
 License notice:
 
@@ -71,8 +71,8 @@ SOFTWARE.
 
 Upstream revision: `11713c683fe4add4fd403ea880580abbc9e0875f`.
 
-- [pstack/skills/blast-radius/SKILL.md](https://github.com/cursor/plugins/blob/11713c683fe4add4fd403ea880580abbc9e0875f/pstack/skills/blast-radius/SKILL.md)
-- [pstack/skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md](https://github.com/cursor/plugins/blob/11713c683fe4add4fd403ea880580abbc9e0875f/pstack/skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md)
+- pstack/skills/blast-radius/SKILL.md
+- pstack/skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md
 
 License notice:
 

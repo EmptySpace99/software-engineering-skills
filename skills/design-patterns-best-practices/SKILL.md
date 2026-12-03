@@ -141,4 +141,4 @@ This skill is synthesized from ideas emphasized in:
 - `Drive Into Design Patterns`
 - `Practical Object-Oriented Design in Ruby` by Sandi Metz
 - `Implementation Patterns` by Kent Beck
-- [CodelyTV Criteria Pattern course](https://github.com/CodelyTV/design_patterns-criteria-course) (including multi-backend and security counterexamples)
+- CodelyTV Criteria Pattern course (including multi-backend and security counterexamples)

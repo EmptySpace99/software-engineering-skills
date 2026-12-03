@@ -1,6 +1,6 @@
 # Testing Failure Contracts
 
-Source: lessons and counterexamples from [CodelyTV/domain_modeling-errors-course](https://github.com/CodelyTV/domain_modeling-errors-course), corrected for behavior-focused tests.
+Source: lessons and counterexamples from CodelyTV/domain_modeling-errors-course, corrected for behavior-focused tests.
 
 ## Domain and Application Tests
 

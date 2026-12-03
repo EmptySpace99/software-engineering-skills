@@ -1186,7 +1186,7 @@ class OpenExchangeGateway implements CurrencyGateway {
 
   async getRate(from: string, to: string): Promise<ExchangeRate> {
     const { data } = await this.http.get(
-      `https://openexchangerates.org/api/latest.json?app_id=${this.apiKey}&base=${from}&symbols=${to}`
+      `https://api.example.com/exchange-rates/latest?app_id=${this.apiKey}&base=${from}&symbols=${to}`
     )
     const rates = (data as { rates: Record<string, number> }).rates
     return { from, to, rate: rates[to] }

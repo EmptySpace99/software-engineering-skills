@@ -1,6 +1,6 @@
 # Cache Design
 
-Source: [CodelyTV/infrastructure_design-cache-course](https://github.com/CodelyTV/infrastructure_design-cache-course), corrected for invalidation, privacy, failure, concurrency, and test semantics.
+Source: CodelyTV/infrastructure_design-cache-course, corrected for invalidation, privacy, failure, concurrency, and test semantics.
 
 A cache is a derived copy, not the source of truth. Add it only after measuring the bottleneck and define acceptable staleness, ownership, invalidation, failure behavior, and removal criteria before implementation. Hit rate alone is not a success metric: compare end-to-end latency, source load, cache cost, and correctness incidents.
 

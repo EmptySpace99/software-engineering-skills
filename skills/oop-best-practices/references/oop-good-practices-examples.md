@@ -1,6 +1,6 @@
 # OOP Good Practices: Course Observations
 
-Source: reviewed lessons and history from [CodelyTV/object_oriented_programming-good_practices-course](https://github.com/CodelyTV/object_oriented_programming-good_practices-course). The repository contains progressive and occasionally overwritten educational snapshots; treat the guidance below as corrected interpretation, not a claim that every proposed refactoring appears in the final tree.
+Source: reviewed lessons and history from CodelyTV/object_oriented_programming-good_practices-course. The repository contains progressive and occasionally overwritten educational snapshots; treat the guidance below as corrected interpretation, not a claim that every proposed refactoring appears in the final tree.
 
 ## Law of Demeter as Knowledge Coupling
 

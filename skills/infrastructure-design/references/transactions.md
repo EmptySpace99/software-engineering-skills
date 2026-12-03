@@ -1,6 +1,6 @@
 # Transactions
 
-Source: [CodelyTV/infrastructure_design-transactions-course](https://github.com/CodelyTV/infrastructure_design-transactions-course), corrected for connection scope, side effects, cleanup, and concurrency.
+Source: CodelyTV/infrastructure_design-transactions-course, corrected for connection scope, side effects, cleanup, and concurrency.
 
 ## Core Guarantee
 

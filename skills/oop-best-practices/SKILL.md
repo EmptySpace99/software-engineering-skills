@@ -146,7 +146,7 @@ This skill is synthesized from ideas emphasized in:
 - Fran Iglesias's `design-principles` articles
 - Fran Iglesias's `good-practices` articles
 - Fran Iglesias's `Object Calisthenics` series
-- [CodelyTV OOP Good Practices course](https://github.com/CodelyTV/object_oriented_programming-good_practices-course) (including progressive and overwritten educational counterexamples)
-- [CodelyTV Aggregates course](https://github.com/CodelyTV/aggregates-course)
-- [CodelyTV Value Objects course](https://github.com/CodelyTV/value_objects-course)
-- [CodelyTV Four Rules of Simple Design course](https://github.com/CodelyTV/four_rules_of_simple_design-course) (including intentional naming, YAGNI, interface, duplication, and testing counterexamples)
+- CodelyTV OOP Good Practices course (including progressive and overwritten educational counterexamples)
+- CodelyTV Aggregates course
+- CodelyTV Value Objects course
+- CodelyTV Four Rules of Simple Design course (including intentional naming, YAGNI, interface, duplication, and testing counterexamples)

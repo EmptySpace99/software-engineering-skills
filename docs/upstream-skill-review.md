@@ -14,9 +14,9 @@ The eight existing skills and the local references relevant to each overlap were
 
 | Source | Reviewed Revision |
 |---|---|
-| [Matt Pocock](https://github.com/mattpocock/skills/tree/49dd158d1076134a641b33efb035946536778336) | `49dd158d1076134a641b33efb035946536778336` |
-| [Addy Osmani](https://github.com/addyosmani/agent-skills/tree/1be8e34187e34647bb83adc3a1323b26ae6f6abe) | `1be8e34187e34647bb83adc3a1323b26ae6f6abe` |
-| [Cursor pstack](https://github.com/cursor/plugins/tree/11713c683fe4add4fd403ea880580abbc9e0875f/pstack/skills) | `11713c683fe4add4fd403ea880580abbc9e0875f` |
+| Matt Pocock | `49dd158d1076134a641b33efb035946536778336` |
+| Addy Osmani | `1be8e34187e34647bb83adc3a1323b26ae6f6abe` |
+| Cursor pstack | `11713c683fe4add4fd403ea880580abbc9e0875f` |
 
 The [source manifest](upstream-review-sources.json) records paths, SHA-256 hashes, revisions, and mappings for each skill. Each skill folder includes the required attribution and MIT notices so they accompany an individual installation. No code from the external repositories was executed.
 
@@ -41,18 +41,18 @@ The eight names are retained and their versions updated to `1.1.0`. The new refe
 
 **This repository:** separating entry points from references suits a broad knowledge library. Its coverage by language and pattern addresses details that the workflow repositories do not develop. Its weakness was that some general recommendations needed selection criteria and evidence examples to prevent applying a technique merely out of habit.
 
-**Matt Pocock:** adopt caller-first analysis and interfaces that hide knowledge, rather than measuring quality by class or line counts. His [writing guide for agents](https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/productivity/writing-for-agents/SKILL.md) explains how access conditions determine which information is consulted. This repository already uses that approach; descriptions have been shortened and precise conditions added. Reorganizing the entire collection around his vocabulary is unnecessary.
+**Matt Pocock:** adopt caller-first analysis and interfaces that hide knowledge, rather than measuring quality by class or line counts. His writing guide for agents explains how access conditions determine which information is consulted. This repository already uses that approach; descriptions have been shortened and precise conditions added. Reorganizing the entire collection around his vocabulary is unnecessary.
 
-**Addy Osmani:** his interface, TDD, and migration skills include more concrete operational checks in the adapted areas. These checks are useful without turning a small improvement into a complete product lifecycle. His [meta-skill](https://github.com/addyosmani/agent-skills/blob/1be8e34187e34647bb83adc3a1323b26ae6f6abe/skills/using-agent-skills/SKILL.md) can chain several workflows; this specialized library requires fewer preliminary steps for a specific technical question. Some selected files mix processes, examples, and tools that belong outside this repository's entry points.
+**Addy Osmani:** his interface, TDD, and migration skills include more concrete operational checks in the adapted areas. These checks are useful without turning a small improvement into a complete product lifecycle. His meta-skill can chain several workflows; this specialized library requires fewer preliminary steps for a specific technical question. Some selected files mix processes, examples, and tools that belong outside this repository's entry points.
 
-**pstack:** its short principles provide useful review questions about states, types, repetition, and consumers. Its larger workflows depend on other skills, Cursor rules, and model runners, as shown in [architect](https://github.com/cursor/plugins/blob/11713c683fe4add4fd403ea880580abbc9e0875f/pstack/skills/architect/SKILL.md). That organization was not transferred to skills intended for Codex, antigravity-cli, and OpenCode. The technical principles are retained with an adjusted scope.
+**pstack:** its short principles provide useful review questions about states, types, repetition, and consumers. Its larger workflows depend on other skills, Cursor rules, and model runners, as shown in architect. That organization was not transferred to skills intended for Codex, antigravity-cli, and OpenCode. The technical principles are retained with an adjusted scope.
 
 ## Filtered Rules
 
-- Matt's TDD requires agreeing every test boundary with the user in advance. Normal test placement remains autonomous; clarification is reserved for consequential contract ambiguity. His two-adapter criterion does not replace a port's justification through isolation or dependency direction. See [TDD](https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/engineering/tdd/SKILL.md) and [deepening](https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/engineering/codebase-design/DEEPENING.md).
-- The approximate test distribution and browser tools in [Addy's TDD](https://github.com/addyosmani/agent-skills/blob/1be8e34187e34647bb83adc3a1323b26ae6f6abe/skills/test-driven-development/SKILL.md) do not become quotas or dependencies. Risk, project commands, and required checks govern verification.
-- [pstack's removal of legacy APIs](https://github.com/cursor/plugins/blob/11713c683fe4add4fd403ea880580abbc9e0875f/pstack/skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md) applies to controlled consumers. Public or independently deployed consumers require a compatible migration. An added field or enum value can also break strict readers.
-- [pstack's idempotency guidance](https://github.com/cursor/plugins/blob/11713c683fe4add4fd403ea880580abbc9e0875f/pstack/skills/principle-make-operations-idempotent/SKILL.md) is supplemented with actual storage and provider guarantees. A local PID does not establish distributed exclusion, and a timeout does not establish that a payment failed.
+- Matt's TDD requires agreeing every test boundary with the user in advance. Normal test placement remains autonomous; clarification is reserved for consequential contract ambiguity. His two-adapter criterion does not replace a port's justification through isolation or dependency direction. See TDD and deepening.
+- The approximate test distribution and browser tools in Addy's TDD do not become quotas or dependencies. Risk, project commands, and required checks govern verification.
+- pstack's removal of legacy APIs applies to controlled consumers. Public or independently deployed consumers require a compatible migration. An added field or enum value can also break strict readers.
+- pstack's idempotency guidance is supplemented with actual storage and provider guarantees. A local PID does not establish distributed exclusion, and a timeout does not establish that a payment failed.
 - Recommendations to delete internal tests are conditional on preserving useful evidence. A test that fails after a refactor can reveal a real regression. Red–Green–Refactor and real-adapter verification of persistence or transport guarantees are retained.
 
 ## Local Contradictions Corrected

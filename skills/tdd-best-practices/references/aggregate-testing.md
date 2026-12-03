@@ -1,6 +1,6 @@
 # Testing DDD Aggregates
 
-Source: lessons and counterexamples from [CodelyTV/aggregates-course](https://github.com/CodelyTV/aggregates-course), corrected and generalized for behavior-focused tests.
+Source: lessons and counterexamples from CodelyTV/aggregates-course, corrected and generalized for behavior-focused tests.
 
 Use this reference when driving or reviewing an aggregate with tests. Keep pure aggregate tests fast and classicist; use integration tests only where persistence, constraints, isolation, or concurrency are the behavior.
 

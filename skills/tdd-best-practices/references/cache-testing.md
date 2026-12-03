@@ -1,6 +1,6 @@
 # Testing Cache Behavior
 
-Source: lessons and counterexamples from [CodelyTV/infrastructure_design-cache-course](https://github.com/CodelyTV/infrastructure_design-cache-course), corrected for behavior-focused and concurrent tests.
+Source: lessons and counterexamples from CodelyTV/infrastructure_design-cache-course, corrected for behavior-focused and concurrent tests.
 
 ## Contract Tests
 

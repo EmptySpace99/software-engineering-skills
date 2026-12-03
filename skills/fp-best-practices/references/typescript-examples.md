@@ -2,7 +2,7 @@
 
 Concepts covered: pure functions, pipe/compose, currying, Option, Either, immutable updates, higher-order functions, branded types, sum types, side effect boundary.
 
-Libraries: [fp-ts](https://gcanti.github.io/fp-ts/), [Effect-TS](https://effect.website/), [Ramda](https://ramdajs.com).
+Libraries: fp-ts, Effect-TS, Ramda.
 
 ---
 

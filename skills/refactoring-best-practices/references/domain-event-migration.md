@@ -1,6 +1,6 @@
 # Introducing Domain Events into Legacy Code
 
-Source: migration lessons and counterexamples from [CodelyTV/domain_modeling-domain_events-course](https://github.com/CodelyTV/domain_modeling-domain_events-course).
+Source: migration lessons and counterexamples from CodelyTV/domain_modeling-domain_events-course.
 
 Introducing events changes coupling, timing, failure behavior, and often consistency. Treat it as an incremental behavior change, not a mechanical class extraction.
 

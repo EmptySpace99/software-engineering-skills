@@ -1,6 +1,6 @@
 # Testing Criteria and Query Adapters
 
-Source: lessons and counterexamples from [CodelyTV/design_patterns-criteria-course](https://github.com/CodelyTV/design_patterns-criteria-course), corrected for behavior-focused tests.
+Source: lessons and counterexamples from CodelyTV/design_patterns-criteria-course, corrected for behavior-focused tests.
 
 ## Test Layers
 

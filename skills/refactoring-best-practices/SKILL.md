@@ -118,9 +118,9 @@ This skill is synthesized from ideas emphasized in:
 - `99 Bottles of OOP` by Sandi Metz
 - `Practical Object-Oriented Design in Ruby` by Sandi Metz
 - Fran Iglesias's `Object Calisthenics` series
-- [CodelyTV Aggregates course](https://github.com/CodelyTV/aggregates-course) (temporal coupling and Aggregate evolution)
-- [CodelyTV Value Objects course](https://github.com/CodelyTV/value_objects-course) (incremental primitive-to-domain-value refactoring)
-- [CodelyTV Repository Pattern course](https://github.com/CodelyTV/repository_pattern-course) (incremental direct-SQL-to-port refactoring)
-- [CodelyTV Domain Events course](https://github.com/CodelyTV/domain_modeling-domain_events-course) (legacy event seams and CDC counterexamples)
-- [CodelyTV Domain Modeling Errors course](https://github.com/CodelyTV/domain_modeling-errors-course) (incremental exception-to-Result and boundary-contract lessons)
-- [CodelyTV Four Rules of Simple Design course](https://github.com/CodelyTV/four_rules_of_simple_design-course) (behavior-preserving tests, speculative-element deletion, and duplication counterexamples)
+- CodelyTV Aggregates course (temporal coupling and Aggregate evolution)
+- CodelyTV Value Objects course (incremental primitive-to-domain-value refactoring)
+- CodelyTV Repository Pattern course (incremental direct-SQL-to-port refactoring)
+- CodelyTV Domain Events course (legacy event seams and CDC counterexamples)
+- CodelyTV Domain Modeling Errors course (incremental exception-to-Result and boundary-contract lessons)
+- CodelyTV Four Rules of Simple Design course (behavior-preserving tests, speculative-element deletion, and duplication counterexamples)

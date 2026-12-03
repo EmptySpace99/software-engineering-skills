@@ -1,6 +1,6 @@
 # Domain Failure Modeling
 
-Source: principles and counterexamples reviewed from [CodelyTV/domain_modeling-errors-course](https://github.com/CodelyTV/domain_modeling-errors-course), corrected and generalized for production use.
+Source: principles and counterexamples reviewed from CodelyTV/domain_modeling-errors-course, corrected and generalized for production use.
 
 Use this reference to define failure vocabulary, ownership, expected control flow, composition, and safe boundary translation. HTTP formatting and operational retry mechanics are separate concerns.
 

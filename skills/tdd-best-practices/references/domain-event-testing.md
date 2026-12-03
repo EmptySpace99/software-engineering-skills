@@ -1,6 +1,6 @@
 # Testing Domain Events
 
-Sources: lessons and counterexamples from [CodelyTV/domain_modeling-domain_events-course](https://github.com/CodelyTV/domain_modeling-domain_events-course), [CodelyTV/ddd_problems-domain_events_errors_handling-course](https://github.com/CodelyTV/ddd_problems-domain_events_errors_handling-course), [CodelyTV/inbox_outbox_pattern-course](https://github.com/CodelyTV/inbox_outbox_pattern-course), [CodelyTV/infrastructure_design-eventbus-db-course](https://github.com/CodelyTV/infrastructure_design-eventbus-db-course), [CodelyTV/infrastructure_design-eventbus-rabbitmq-course](https://github.com/CodelyTV/infrastructure_design-eventbus-rabbitmq-course), and [CodelyTV/infrastructure_design-eventbus-aws-course](https://github.com/CodelyTV/infrastructure_design-eventbus-aws-course), corrected for behavior-focused and failure-focused tests.
+Sources: lessons and counterexamples from CodelyTV/domain_modeling-domain_events-course, CodelyTV/ddd_problems-domain_events_errors_handling-course, CodelyTV/inbox_outbox_pattern-course, CodelyTV/infrastructure_design-eventbus-db-course, CodelyTV/infrastructure_design-eventbus-rabbitmq-course, and CodelyTV/infrastructure_design-eventbus-aws-course, corrected for behavior-focused and failure-focused tests.
 
 ## Aggregate Event Tests
 

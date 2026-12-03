@@ -1,6 +1,6 @@
 # Four Rules of Simple Design
 
-Source: [CodelyTV Four Rules of Simple Design course](https://github.com/CodelyTV/four_rules_of_simple_design-course)
+Source: CodelyTV Four Rules of Simple Design course
 
 Apply Kent Beck's rules in priority order. Higher rules constrain lower ones:
 

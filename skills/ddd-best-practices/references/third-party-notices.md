@@ -6,9 +6,9 @@ The selectively adapted guidance in this skill was reviewed on 2026-10-11. These
 
 Upstream revision: `49dd158d1076134a641b33efb035946536778336`.
 
-- [skills/engineering/domain-modeling/SKILL.md](https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/engineering/domain-modeling/SKILL.md)
-- [skills/engineering/domain-modeling/GLOSSARY-FORMAT.md](https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/engineering/domain-modeling/GLOSSARY-FORMAT.md)
-- [skills/engineering/domain-modeling/ADR-FORMAT.md](https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/engineering/domain-modeling/ADR-FORMAT.md)
+- skills/engineering/domain-modeling/SKILL.md
+- skills/engineering/domain-modeling/GLOSSARY-FORMAT.md
+- skills/engineering/domain-modeling/ADR-FORMAT.md
 
 License notice:
 
@@ -40,8 +40,8 @@ SOFTWARE.
 
 Upstream revision: `11713c683fe4add4fd403ea880580abbc9e0875f`.
 
-- [pstack/skills/principle-model-the-domain/SKILL.md](https://github.com/cursor/plugins/blob/11713c683fe4add4fd403ea880580abbc9e0875f/pstack/skills/principle-model-the-domain/SKILL.md)
-- [pstack/skills/principle-boundary-discipline/SKILL.md](https://github.com/cursor/plugins/blob/11713c683fe4add4fd403ea880580abbc9e0875f/pstack/skills/principle-boundary-discipline/SKILL.md)
+- pstack/skills/principle-model-the-domain/SKILL.md
+- pstack/skills/principle-boundary-discipline/SKILL.md
 
 License notice:
 

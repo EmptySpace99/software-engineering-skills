@@ -2,7 +2,7 @@
 
 Concepts covered: pure functions, composition/pipe, currying, Maybe/Option, Either/Result, immutable updates, higher-order functions, sum types, side effect boundary.
 
-Libraries: native ES2022+, [Ramda](https://ramdajs.com), [fp-ts](https://gcanti.github.io/fp-ts/).
+Libraries: native ES2022+, Ramda, fp-ts.
 
 ---
 

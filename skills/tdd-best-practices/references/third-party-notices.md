@@ -6,9 +6,9 @@ The selectively adapted guidance in this skill was reviewed on 2026-10-11. These
 
 Upstream revision: `49dd158d1076134a641b33efb035946536778336`.
 
-- [skills/engineering/tdd/SKILL.md](https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/engineering/tdd/SKILL.md)
-- [skills/engineering/tdd/tests.md](https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/engineering/tdd/tests.md)
-- [skills/engineering/tdd/mocking.md](https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/engineering/tdd/mocking.md)
+- skills/engineering/tdd/SKILL.md
+- skills/engineering/tdd/tests.md
+- skills/engineering/tdd/mocking.md
 
 License notice:
 
@@ -40,7 +40,7 @@ SOFTWARE.
 
 Upstream revision: `1be8e34187e34647bb83adc3a1323b26ae6f6abe`.
 
-- [skills/test-driven-development/SKILL.md](https://github.com/addyosmani/agent-skills/blob/1be8e34187e34647bb83adc3a1323b26ae6f6abe/skills/test-driven-development/SKILL.md)
+- skills/test-driven-development/SKILL.md
 
 License notice:
 
@@ -72,9 +72,9 @@ SOFTWARE.
 
 Upstream revision: `11713c683fe4add4fd403ea880580abbc9e0875f`.
 
-- [pstack/skills/tdd/SKILL.md](https://github.com/cursor/plugins/blob/11713c683fe4add4fd403ea880580abbc9e0875f/pstack/skills/tdd/SKILL.md)
-- [pstack/skills/principle-test-behavior-not-implementation/SKILL.md](https://github.com/cursor/plugins/blob/11713c683fe4add4fd403ea880580abbc9e0875f/pstack/skills/principle-test-behavior-not-implementation/SKILL.md)
-- [pstack/skills/principle-prove-it-works/SKILL.md](https://github.com/cursor/plugins/blob/11713c683fe4add4fd403ea880580abbc9e0875f/pstack/skills/principle-prove-it-works/SKILL.md)
+- pstack/skills/tdd/SKILL.md
+- pstack/skills/principle-test-behavior-not-implementation/SKILL.md
+- pstack/skills/principle-prove-it-works/SKILL.md
 
 License notice:
 

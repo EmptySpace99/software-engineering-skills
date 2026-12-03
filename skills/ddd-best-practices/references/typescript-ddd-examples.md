@@ -2,7 +2,7 @@
 
 Practical TypeScript implementations of DDD building blocks, based on the CodelyTV `typescript-ddd-example` repository. These show the full stack of building blocks working together in a real bounded context.
 
-Source: https://github.com/CodelyTV/typescript-ddd-example
+Source: CodelyTV/typescript-ddd-example
 
 ---
 

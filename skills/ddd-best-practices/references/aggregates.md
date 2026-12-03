@@ -1,6 +1,6 @@
 # Aggregates and Aggregate Roots
 
-Source: [CodelyTV/aggregates-course](https://github.com/CodelyTV/aggregates-course), synthesized with the aggregate rules in Evans and Vernon.
+Source: CodelyTV/aggregates-course, synthesized with the aggregate rules in Evans and Vernon.
 
 Use this reference to discover, review, split, or implement aggregate boundaries. Treat the course as design evidence, not as production-ready code: retain the principles below and avoid copying its unsafe concurrency and testing details.
 

@@ -6,7 +6,7 @@ The selectively adapted guidance in this skill was reviewed on 2026-10-11. These
 
 Upstream revision: `1be8e34187e34647bb83adc3a1323b26ae6f6abe`.
 
-- [skills/code-simplification/SKILL.md](https://github.com/addyosmani/agent-skills/blob/1be8e34187e34647bb83adc3a1323b26ae6f6abe/skills/code-simplification/SKILL.md)
+- skills/code-simplification/SKILL.md
 
 License notice:
 
@@ -38,8 +38,8 @@ SOFTWARE.
 
 Upstream revision: `11713c683fe4add4fd403ea880580abbc9e0875f`.
 
-- [pstack/skills/principle-type-system-discipline/SKILL.md](https://github.com/cursor/plugins/blob/11713c683fe4add4fd403ea880580abbc9e0875f/pstack/skills/principle-type-system-discipline/SKILL.md)
-- [pstack/skills/principle-minimize-reader-load/SKILL.md](https://github.com/cursor/plugins/blob/11713c683fe4add4fd403ea880580abbc9e0875f/pstack/skills/principle-minimize-reader-load/SKILL.md)
+- pstack/skills/principle-type-system-discipline/SKILL.md
+- pstack/skills/principle-minimize-reader-load/SKILL.md
 
 License notice:
 
