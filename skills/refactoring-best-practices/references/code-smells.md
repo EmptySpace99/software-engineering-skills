@@ -233,4 +233,3 @@ How to investigate:
 
 Move to apply: Move validation into the Value Object that owns intrinsic validity; Move Method behind the Aggregate Root for stateful rules; Extract Class or first-class collection when one concept is scattered; Reshape Module / Boundary when co-change shows the architecture cuts through a cohesive concept; Move Module / File when the boundary is sound but the file is misplaced. Treat temporal coupling as evidence, never as proof.
 
-Source: CodelyTV/aggregates-course, temporal-coupling lesson and history examples.

@@ -1,7 +1,5 @@
 # Testing Value Objects
 
-Source: lessons and counterexamples from CodelyTV/value_objects-course, corrected for semantic equality, deep immutability, deterministic time, and reliable TypeScript validation.
-
 Use this reference to drive or review the public contract of a Value Object. Test only capabilities the type actually exposes; a scalar identifier does not need date, normalization, serialization, or arithmetic tests unless those behaviors are part of its contract.
 
 ## Start from the Semantic Contract

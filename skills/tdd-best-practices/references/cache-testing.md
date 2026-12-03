@@ -1,7 +1,5 @@
 # Testing Cache Behavior
 
-Source: lessons and counterexamples from CodelyTV/infrastructure_design-cache-course, corrected for behavior-focused and concurrent tests.
-
 ## Contract Tests
 
 Run the same cache-decorator contract against a fake and the real adapter:

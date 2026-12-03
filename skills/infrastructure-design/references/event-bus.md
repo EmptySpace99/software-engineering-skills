@@ -1,7 +1,5 @@
 # Event Delivery Infrastructure
 
-Sources: CodelyTV event-bus courses, inbox_outbox_pattern-course, infrastructure_design-eventbus-db-course, infrastructure_design-eventbus-rabbitmq-course, infrastructure_design-eventbus-aws-course, domain_modeling-domain_events-course, and ddd_problems-domain_events_errors_handling-course, corrected for transaction, retry, ordering, and consumer semantics.
-
 This reference owns transport and reliability. The domain owns which facts occurred; the application translates public contracts; infrastructure delivers them.
 
 ## Message Contract Assumptions

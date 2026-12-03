@@ -1,7 +1,5 @@
 # Criteria Pattern
 
-Source: principles and counterexamples reviewed from CodelyTV/design_patterns-criteria-course, corrected and generalized for production use.
-
 Criteria is a typed Query Object that carries predicates, ordering, and pagination without exposing SQL, ORM, or search-engine syntax to callers.
 
 ## When to Use It

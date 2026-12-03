@@ -1,7 +1,5 @@
 # Testing Transaction Boundaries
 
-Source: lessons and counterexamples from CodelyTV/infrastructure_design-transactions-course, corrected for concurrency and failure semantics.
-
 ## Unit Tests
 
 Use a recording transaction fake to verify the application contract: begin before work, commit only after success, rollback after a work failure, rethrow the primary error, and return the wrapped result. Test explicit decorators through their public interface. A mock that only proves `beginTransaction()` was called does not prove atomicity.

@@ -1,7 +1,5 @@
 # Testing Criteria and Query Adapters
 
-Source: lessons and counterexamples from CodelyTV/design_patterns-criteria-course, corrected for behavior-focused tests.
-
 ## Test Layers
 
 - Parser tests: strict fields/operators, typed values, complexity limits, page bounds, malformed cursors.

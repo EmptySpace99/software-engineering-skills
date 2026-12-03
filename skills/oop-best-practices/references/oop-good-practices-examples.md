@@ -1,7 +1,5 @@
 # OOP Good Practices: Course Observations
 
-Source: reviewed lessons and history from CodelyTV/object_oriented_programming-good_practices-course. The repository contains progressive and occasionally overwritten educational snapshots; treat the guidance below as corrected interpretation, not a claim that every proposed refactoring appears in the final tree.
-
 ## Law of Demeter as Knowledge Coupling
 
 The TypeScript finder reaches through `User -> UserFullName -> UserName/UserLastName -> value` to format a name. The problem is not the number of dots by itself: the finder knows the nested representation and changes when that representation changes.

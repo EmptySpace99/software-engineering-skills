@@ -1,7 +1,5 @@
 # Domain Event Design
 
-Source: principles and counterexamples reviewed from CodelyTV/domain_modeling-domain_events-course, corrected and generalized for production use.
-
 Use this reference to decide what a Domain Event means, where it originates, what it contains, and how it differs from an Integration Event. Delivery infrastructure is a separate concern.
 
 ## Domain Facts, Not Commands

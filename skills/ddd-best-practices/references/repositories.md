@@ -1,7 +1,5 @@
 # Repositories in DDD
 
-Source: principles and counterexamples reviewed from CodelyTV/repository_pattern-course, corrected and generalized for production use.
-
 Use this reference to design or review repository contracts, distinguish repositories from DAOs and gateways, and choose the right persistence and query boundaries.
 
 ## Decision Summary

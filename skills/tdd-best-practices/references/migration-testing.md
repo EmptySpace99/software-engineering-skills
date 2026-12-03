@@ -1,7 +1,5 @@
 # Testing Data Migrations
 
-Source: testing gaps and counterexamples from CodelyTV/data_migration-course.
-
 Use disposable production-compatible stores and representative dirty data. Unit tests for a transformer do not prove batching, locking, constraints, restart, or cutover behavior.
 
 ## Core Matrix

@@ -1,7 +1,5 @@
 # Transactions
 
-Source: CodelyTV/infrastructure_design-transactions-course, corrected for connection scope, side effects, cleanup, and concurrency.
-
 ## Core Guarantee
 
 A transaction is atomic only when every participating database operation uses the same transaction-scoped connection. Opening a transaction on one connection while repositories borrow others from a pool provides no shared commit or rollback. Pass the scoped handle explicitly or bind it to request/job-local async context; never store the active connection in a singleton shared by concurrent requests.

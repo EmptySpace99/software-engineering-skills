@@ -1,7 +1,5 @@
 # Value Objects: Design, Implementation, and Evolution
 
-Source: corrected synthesis of CodelyTV/value_objects-course, with DDD, language, and production-safety caveats.
-
 Use this as the canonical detailed Value Object reference. The course is valuable as a progression of refactorings, but several snapshots are intentionally intermediate or technically unsafe. Follow the contracts below rather than copying its implementations verbatim.
 
 ## Core Contract

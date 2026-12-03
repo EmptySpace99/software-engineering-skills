@@ -1,7 +1,5 @@
 # Database Views
 
-Source: CodelyTV/infrastructure_design-views-course
-
 ## Standard Database View
 
 **Intent:** Encapsulate a complex SELECT query as a named virtual table, simplifying read access across the application.

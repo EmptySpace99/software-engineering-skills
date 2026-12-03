@@ -1,7 +1,5 @@
 # Testing Failure Contracts
 
-Source: lessons and counterexamples from CodelyTV/domain_modeling-errors-course, corrected for behavior-focused tests.
-
 ## Domain and Application Tests
 
 - Assert the typed class/variant/code first; assert message text only when copy is contractual.

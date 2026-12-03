@@ -176,8 +176,6 @@ let parseAge (raw: string) : Result<int, string> =
 
 Expected typed failures can coexist with an exception/defect channel for bugs and unexpected infrastructure failures. An effect system models both channels explicitly, but the program must be executed by its runtime; awaiting an Effect value is not execution.
 
-Source lesson: CodelyTV Domain Modeling Errors course, generalized from its Optional, Either, Result, fp-ts, Scala, and Effect comparisons.
-
 ## Making Illegal States Unrepresentable
 
 The goal is to design types so that the invalid combinations simply cannot be constructed.

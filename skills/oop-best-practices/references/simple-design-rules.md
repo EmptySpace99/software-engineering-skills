@@ -1,7 +1,5 @@
 # Four Rules of Simple Design
 
-Source: CodelyTV Four Rules of Simple Design course
-
 Apply Kent Beck's rules in priority order. Higher rules constrain lower ones:
 
 1. Passes the tests

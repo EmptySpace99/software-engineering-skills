@@ -1,7 +1,5 @@
 # Testing Read Models and Projections
 
-Source: lessons and counterexamples from CodelyTV/domain_modeling-projections-course, corrected for durable delivery, concurrency, versioning, and rebuild semantics.
-
 ## Test Layers
 
 - Unit-test a projector's state transition with a fake repository and controlled event metadata.

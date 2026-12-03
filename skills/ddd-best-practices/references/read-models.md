@@ -1,6 +1,6 @@
 # Read Models and Projections
 
-How to build the read side of CQRS: when to use read models instead of aggregates for queries, how to structure them, and how to keep them updated via projections driven by domain events. Sources: CodelyTV `use_case-aggregates_read_model_ddd-course` and `domain_modeling-projections-course`.
+How to build the read side of CQRS: when to use read models instead of aggregates for queries, how to structure them, and how to keep them updated via projections driven by domain events.
 
 ---
 
